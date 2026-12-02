@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Food Delivery System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="#"><span class="brand-mark">B</span><span>Bite<span class="brand-accent">Route</span></span></a><span class="header-note">Discover good food, close to home</span></header>
+<main class="container">
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">FIND YOUR NEXT FAVOURITE</p><h1>Online Food<br><span>Delivery System</span></h1><p class="intro">Explore restaurants, discover different food categories, and find where your next meal is waiting.</p><button id="loadBtn" class="load-button" type="button"><span>Load Restaurants</span><span aria-hidden="true">↗</span></button><p class="microcopy">A curated list of restaurants across India</p></div>
+<div class="hero-art" aria-hidden="true"><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div><div class="food-plate"><span>🍽️</span></div><span class="floating-tag tag-top">FRESH PICKS</span><span class="floating-tag tag-bottom">MADE FOR YOU</span></div>
+</section>
+<section class="restaurants-section" aria-labelledby="restaurantsHeading">
+<div class="section-heading"><div><p class="eyebrow">THE RESTAURANT GUIDE</p><h2 id="restaurantsHeading">Explore restaurants</h2></div><span id="restaurantCount" class="count-pill">Not loaded</span></div>
+<div id="statusMessage" class="status-message" role="status" aria-live="polite">Press “Load Restaurants” to view the available restaurants.</div><div id="restaurantList" class="restaurant-grid"></div>
+</section></main>
+<footer class="site-footer"><span>BiteRoute <span class="footer-dot">•</span> Online Food Delivery System</span><span>Discover. Choose. Enjoy.</span></footer>
+</body></html>
